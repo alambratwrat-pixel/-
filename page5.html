@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html dir="rtl">
+
+<head>
+    <link rel="stylesheet" href="stylsheet.css">
+
+    <title>المزيد عن الأمن السيبراني</title>
+    <style>
+        .option {
+            padding: 10px;
+            margin: 6px 0;
+            background: #eee;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.2s;
+        }
+
+        .correct {
+            background: #8df58d !important;
+        }
+
+        .wrong {
+            background: #ff9999 !important;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <nav>
+        <p align="center">
+            <a href="index.html" target="_blank">الصفحه الرئيسيه&nbsp;&nbsp;&nbsp;&nbsp;</a>
+            <a href="page2.html" target="_blank">مفهوم الامن السيبراني&nbsp;&nbsp;&nbsp;&nbsp;</a>
+            <a href="page3.html" target="_blank">ادوات و تقنيات الامن السيبراني&nbsp;&nbsp;&nbsp;&nbsp;</a>
+            <a href="page4.html" target="_blank">انواع التهديدات السيبرانيه&nbsp;&nbsp;&nbsp;&nbsp;</a>
+            <a href="page5.html" target="_blank">المزيد عن الامن السيبراني&nbsp;&nbsp;&nbsp;&nbsp;</a>
+        </p>
+    </nav>
+    <hr>
+    <h2>أسئلة الأمن السيبراني</h2>
+
+    <div class="question">
+        <p><strong>1. ما هو أقوى نوع لكلمة المرور؟</strong></p>
+        <div class="option" data-correct="true">كلمة مرور تحتوي حروف كبيرة وصغيرة وأرقام ورموز</div>
+        <div class="option" data-correct="false">كلمة من 6 أرقام فقط</div>
+        <div class="option" data-correct="false">اسم المستخدم مكرر</div>
+    </div>
+    <br>
+
+    <div class="question">
+        <p><strong>2. عند وصول رسالة مشبوهة ما التصرف الصحيح؟</strong></p>
+        <div class="option" data-correct="true">حذف الرسالة فوراً</div>
+        <div class="option" data-correct="false">فتح الرابط للتأكد</div>
+        <div class="option" data-correct="false">مشاركة الرسالة مع الآخرين</div>
+    </div>
+    <br>
+
+    <div class="question">
+        <p><strong>3. ما هو التصيد الإلكتروني؟</strong></p>
+        <div class="option" data-correct="true">محاولة سرقة البيانات عبر رسائل مزيفة</div>
+        <div class="option" data-correct="false">اختبار سرعة الإنترنت</div>
+        <div class="option" data-correct="false">تنزيل برنامج حماية</div>
+        
+    </div>
+    <br>
+
+    <script>
+        document.querySelectorAll(".option").forEach(opt => {
+            opt.addEventListener("click", () => {
+                if (opt.dataset.correct === "true") {
+                    opt.classList.add("correct");
+                } else {
+                    opt.classList.add("wrong");
+                }
+            });
+        });
+
+
+    </script>
+
+
+    <center>
+        <a class="btn" href="https://cert.gov.om/" target="_blank">اضغط هنا لمزيد من المعلومات</a>
+    </center>
+
+
+
+
+    <hr>
+
+  <div class="footer"> 
+        <p align="center">
+      حقوق النشر محفوظة للأمبراطورات حور وهاجر 10/2 &copy;
+    </p>
+ </div>
+
+</body>
+
+</html>
